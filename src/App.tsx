@@ -67,6 +67,9 @@ export default function App() {
       <h1><span>Cloud Tao</span><b>云上道观</b></h1>
       <p className="subtitle">{t('subtitle')}</p>
       <button className="primary-button enter-button" onClick={() => {setEntered(true);if(!identity)setNamingOpen(true)}}>{t('enter')} <span>→</span></button>
+      <a href={`${import.meta.env.BASE_URL}i-ching-book/`} style={{color:'inherit',position:'relative',zIndex:1}}>
+        {i18n.resolvedLanguage==='zh'?'藏书阁 · 易经答案之书':'From the library · The I Ching Book of Answers'}
+      </a>
       <button className="language-button" onClick={toggleLang}>{t('lang')}</button>
     </section>}
     {entered && <section className="world">

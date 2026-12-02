@@ -6,3 +6,6 @@
 
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
+
+/pathfinding-demo/*
+  X-Robots-Tag: noindex

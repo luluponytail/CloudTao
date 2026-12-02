@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cloudtao.cloudtao.workers.dev/sitemap.xml
